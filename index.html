@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Purple Profile</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, sans-serif;
+        }
+        
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #f8f4ff, #eae2f8);
+            padding: 20px;
+        }
+        
+        .profile-card {
+            width: 300px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(147, 112, 219, 0.15);
+            overflow: hidden;
+            text-align: center;
+            padding: 30px 25px;
+        }
+        
+        .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #baa1e6, #9370db);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 40px;
+        }
+        
+        .name {
+            font-size: 22px;
+            font-weight: 600;
+            color: #4b0082;
+            margin-bottom: 5px;
+        }
+        
+        .title {
+            font-size: 15px;
+            color: #9370db;
+            margin-bottom: 20px;
+        }
+        
+        .bio {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.5;
+            margin-bottom: 25px;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+        
+        .social-link {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: #f5f0ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #9370db;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+        
+        .social-link:hover {
+            background: #9370db;
+            color: white;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 10px 25px;
+            background: #9370db;
+            color: white;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 14px;
+            transition: all 0.2s ease;
+        }
+        
+        .btn:hover {
+            background: #7b5fb9;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <div class="avatar">
+            <i class="fas fa-user"></i>
+        </div>
+        <h2 class="name">John Ismael Dula</h2>
+        <p class="title">Student</p>
+        <p class="bio">Life is good to me thanks.</p>
+        
+        <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+        </div>
+        
+        <a href="#" class="btn">Contact Me</a>
+    </div>
+</body>
+</html>
